@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kian Dave F. De Los Reyes - Resume</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Header with name and stact info -->
+    <header>
+        <h1>KIAN DAVE F. DE LOS REYES</h1>
+        <p>Email: <a href="mailto:kiandavedelosreyes5@email.com">kiandavedelosreyes5@email.com</a> | 
+           Phone: <a href="tel:+639708738338">09708738338</a></p>
+        <hr>
+    </header>
+
+    <!-- Professional Summary -->
+    <section id="summary">
+        <h2>Professional Summary</h2>
+        <p>
+            Motivated student with foundational skills in HTML and CSS, 
+            experienced in assisting web application development and improving user interfaces.
+        </p>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills">
+        <h2>Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript (Basic)</li>
+            <li>User Interface Improvement</li>
+            <li>Research Skills</li>
+        </ul>
+    </section>
+
+    <!-- Education -->
+    <section id="education">
+        <h2>Education</h2>
+        <article>
+            <h3>College Student</h3>
+            <p>Expected Graduation: 2026</p>
+        </article>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience">
+        <h2>Experience</h2>
+        <article>
+            <ul>
+                <li>Assisted in developing web applications using HTML, CSS, and JavaScript.</li>
+                <li>Improved user interface designs for better user experience.</li>
+                <li>Optimized layouts for responsive design.</li>
+            </ul>
+        </article>
+    </section>
+
+    <!-- Research & Development -->
+    <section id="research">
+        <h2>Research & Development</h2>
+        <article>
+            <ul>
+                <li>Developed a focused daily research routine.</li>
+                <li>Broke down complex topics into manageable segments.</li>
+                <li>Ensured consistent progress and timely completion of assignments.</li>
+            </ul>
+        </article>
+    </section>
+
+    <!-- Languages -->
+    <section id="languages">
+        <h2>Languages</h2>
+        <p>English | Filipino</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <hr>
+        <p>&copy; 2026 Kian Dave F. De Los Reyes</p>
+    </footer>
+
+</body>
+</html>
